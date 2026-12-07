@@ -7,6 +7,14 @@ A row-level data-quality report for the DeepChem ESOL solubility benchmark. Eigh
 - [Check the six selected experimental references](results/reference_checks.csv)
 - [Inspect the fixed-split model comparison](results/sensitivity.json)
 
+## Verify the structures in a browser
+
+[Read the executed RDKit notebook](ESOL_Graph_Check.ipynb) · [Run the verified notebook version in Google Colab](https://colab.research.google.com/github/Lindaa283/AI-Drug-Discovery/blob/fca3f30c4a2c797a2fdd8a96412ed66dc823c472/esol-ester-audit/ESOL_Graph_Check.ipynb) · [Inspect the successful GitHub Actions run](https://github.com/Lindaa283/AI-Drug-Discovery/actions/runs/47747803136)
+
+The notebook downloads the original DeepChem CSV by Git blob and checks its SHA-256 digest. It parses all 1,128 SMILES as molecular graphs and compares them with 144 straight-chain ester templates. Twenty-seven records match the scope by both name and structure. Eight names disagree with the encoded molecules, including three pairs with the same molecular formula. The graph-based check recovers the seven-member cycle and the separate mismatch on line 577. It uses the same source table as the first audit. Assigning the original laboratory measurements would require additional provenance.
+
+To inspect one record, change `example_line` in the last code cell. Line 63 changes molecular formula, whereas line 632 preserves the formula and changes the identity. The public workflow re-executes the notebook when the notebook or workflow changes on the main branch.
+
 ## Reproduce
 
 From this directory, the first command uses Python 3.9+ and its standard library. The second additionally requires NumPy. Both commands were rerun against the pinned source files before release.
