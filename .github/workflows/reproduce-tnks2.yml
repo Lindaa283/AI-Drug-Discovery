@@ -34,3 +34,7 @@ jobs:
           python "$workdir/check_dates.py"
           diff -qr results "$workdir/results"
           echo "All $(find results -type f | wc -l) published output files match the clean run byte for byte." >> "$GITHUB_STEP_SUMMARY"
+      - name: Recompute the leave-one-publication-out table
+        run: |
+          python source-sensitivity/check_sources.py > "$RUNNER_TEMP/tnks2-source-check.csv"
+          diff -u source-sensitivity/by_doi.csv "$RUNNER_TEMP/tnks2-source-check.csv"
