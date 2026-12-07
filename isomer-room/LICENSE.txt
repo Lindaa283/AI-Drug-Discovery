@@ -1,0 +1,3 @@
+Isomer Room project files
+
+You may download, build, install, run and evaluate these project files and share the link to the original project for educational demonstration and competition judging. Other rights are reserved. Upstream components retain their own licenses. Godot Engine is distributed under the MIT license. Its copyright and third-party notices can be found at https://godotengine.org/license/ . The OpenXR vendor plugin includes its upstream notices in its distribution.
