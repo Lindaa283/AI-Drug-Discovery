@@ -1,0 +1,13 @@
+{
+  "eligible_activities": 700,
+  "eligible_historical_identities": 534,
+  "B2_count": 305,
+  "B2_prior": 100,
+  "B2_canonical": 97,
+  "B2_exact_value": 91,
+  "B2_prior_references": 39,
+  "B2_matched_records": 189,
+  "test_count": 268,
+  "test_prior": 95,
+  "test_residual": 173
+}

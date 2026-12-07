@@ -1,0 +1,8 @@
+scenario,score,n,spearman,overlap_at_10,at_most_10nM_at_10
+primary,boltz_score,268,0.8649246150872059,3.0,9.0
+primary,knn5_score,268,0.6194320449920819,1.0,9.0
+exclude_two_traced_leaders,boltz_score,266,0.8618546945400687,2.0,9.0
+exclude_two_traced_leaders,knn5_score,266,0.6354014913055601,1.0,9.0
+no_match_in_dated_screen,boltz_score,173,0.8841925585549264,3.0,9.0
+no_match_in_dated_screen,knn5_score,173,0.5862540264844588,2.3000000000000003,7.800000000000001
+no_match_in_dated_screen,dated_knn5_score,173,0.6230774549075668,2.6,7.6

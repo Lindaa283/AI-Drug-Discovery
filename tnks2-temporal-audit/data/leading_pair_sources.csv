@@ -1,0 +1,3 @@
+source_row,compound,inchikey,pdb_id,component_id,pdb_release,bindingdb_monomer,bindingdb_date,bindingdb_IC50_nM,bindingdb_url,pdb_url,publication_doi
+903,TA-92,VADYPHREEXKWAX-UHFFFAOYSA-N,5FPG,Q28,2016-12-14,50234915,2019-06-20,0.100,https://www.bindingdb.org/rwd/bind/chemsearch/marvin/MolStructure.jsp?monomerid=50234915,https://www.rcsb.org/structure/5FPG,10.1021/acs.jmedchem.6b01574
+905,TA-91,HILQRGHXDPSDBM-UHFFFAOYSA-N,5FPF,5ZI,2016-12-14,50234916,2019-06-20,0.200,https://www.bindingdb.org/rwd/bind/chemsearch/marvin/MolStructure.jsp?monomerid=50234916,https://www.rcsb.org/structure/5FPF,10.1021/acs.jmedchem.6b01574

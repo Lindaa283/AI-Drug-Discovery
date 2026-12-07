@@ -1,0 +1,15 @@
+ChEMBL Web Services, retrieved on 2026-12-07.
+Service base: https://www.ebi.ac.uk/chembl/api/data/
+GET status.json
+GET activity.json
+    target_chembl_id=CHEMBL6154
+    standard_type=IC50
+    limit=750
+    offset=0,750
+    only=activity_id,assay_chembl_id,document_chembl_id,document_year,molecule_chembl_id,canonical_smiles,standard_relation,standard_value,standard_units,target_chembl_id,standard_type,data_validity_comment
+GET document.json
+    document_chembl_id__in=<each group of at most 30 distinct document IDs from the activity response>
+    limit=100
+    only=document_chembl_id,year,doi,pubmed_id,doc_type,title,journal_full_title,journal
+
+The captured responses include 1,191 activities and all 82 referenced documents before the historical eligibility rules. The offline analysis uses the saved records.

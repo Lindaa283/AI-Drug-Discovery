@@ -1,0 +1,23 @@
+{
+  "data_md5": "77a7e6894646291dda626c846b773ea1",
+  "source_rows": 1137,
+  "earlier_with_labels": 776,
+  "later_with_labels": 274,
+  "later_with_score_and_label": 273,
+  "repeated_structures": 5,
+  "test": 268,
+  "test_scaffolds": 131,
+  "at_most_10nM_in_test": 108,
+  "at_most_100nM_in_test": 166,
+  "earlier_1000fold_exclusions": 21,
+  "scaffold_bootstrap_replicates": 4000,
+  "bootstrap_seed": 20261207,
+  "boltz_minus_knn5_spearman_95pct_scaffold_bootstrap": [
+    0.14331330178472843,
+    0.3471730295210731
+  ],
+  "rdkit": "2026.09.3",
+  "pandas": "2.2.3",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0"
+}

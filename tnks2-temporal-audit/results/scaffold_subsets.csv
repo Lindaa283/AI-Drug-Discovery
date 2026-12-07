@@ -1,0 +1,5 @@
+scaffold_in_B1,score,n,spearman
+False,boltz_score,192,0.8746321802636339
+False,knn5_score,192,0.5948079701019519
+True,boltz_score,76,0.74801525493742
+True,knn5_score,76,0.6212647772308866
