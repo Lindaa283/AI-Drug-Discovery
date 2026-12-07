@@ -1,0 +1,42 @@
+{
+  "training_n": 884,
+  "excluded_without_cycle": [
+    577
+  ],
+  "holdout": {
+    "cycle": {
+      "n": 7,
+      "ols_original": 0.5089926449180205,
+      "ols_aligned": 0.2509099291191805,
+      "published_original": 0.474,
+      "published_aligned": 0.17142857142857135
+    },
+    "control": {
+      "n": 236,
+      "ols_original": 0.9510966196122552,
+      "ols_aligned": 0.9510966196122552,
+      "published_original": 0.64775,
+      "published_aligned": 0.64775
+    },
+    "all": {
+      "n": 243,
+      "ols_original": 0.9383611141683884,
+      "ols_aligned": 0.9309266326433189,
+      "published_original": 0.6427448559670782,
+      "published_aligned": 0.6340288065843621
+    }
+  },
+  "published_column_full_table_mae": {
+    "original": 0.6978617021276595,
+    "seven_rows_aligned": 0.6959840425531915
+  },
+  "coefficients": {
+    "intercept": -0.2231583420276596,
+    "Minimum Degree": -0.29243943758126867,
+    "Molecular Weight": -0.012583800453908878,
+    "Number of H-Bond Donors": 0.02789940743967196,
+    "Number of Rings": -0.5078987220577209,
+    "Number of Rotatable Bonds": -0.17111462182303785,
+    "Polar Surface Area": 0.03259774366737897
+  }
+}

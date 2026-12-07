@@ -1,0 +1,7 @@
+compound,temp_C,solubility,unit,molar_mass_g_mol,source
+methyl butyrate,21,0.1528,mol/L,,https://srdata.nist.gov/solubility/IUPAC/SDS-48/SDS-48.pdf#page=218
+propyl butyrate,17,0.0124,mol/L,,https://srdata.nist.gov/solubility/IUPAC/SDS-49/SDS-49.pdf#page=69
+ethyl butyrate,22,0.0531,mol/L,,https://srdata.nist.gov/solubility/IUPAC/SDS-48/SDS-48.pdf#page=326
+pentyl propanoate,25,0.908,g/L,144.2114,https://srdata.nist.gov/solubility/IUPAC/SDS-49/SDS-49.pdf#page=136
+ethyl pentanoate,25,2.366,g/L,130.1849,https://srdata.nist.gov/solubility/IUPAC/SDS-49/SDS-49.pdf#page=75
+propyl propanoate,25,5.623,g/L,116.1583,https://srdata.nist.gov/solubility/IUPAC/SDS-48/SDS-48.pdf#page=354

@@ -1,0 +1,54 @@
+{
+  "baseline": {
+    "training_n": 19,
+    "test_n": 8,
+    "intercept": 1.8082876370887342,
+    "slope": -0.5203464606181456,
+    "mae": {
+      "all": {
+        "name": 0.05793214107676979,
+        "smiles": 0.480475448654038
+      },
+      "different_formula": {
+        "name": 0.06138035892323035,
+        "smiles": 0.7374496510468596
+      },
+      "same_formula": {
+        "name": 0.052185111332668864,
+        "smiles": 0.052185111332668864
+      }
+    }
+  },
+  "source_counts": [
+    1128,
+    1144
+  ],
+  "eligible": 27,
+  "eligible_archive": 27,
+  "source_name_keys_match": true,
+  "identical_archive_rows": 27,
+  "unmatched_names": [
+    [],
+    []
+  ],
+  "unmatched_structures": [
+    [],
+    []
+  ],
+  "counts": {
+    "agreement": 19,
+    "different_formula": 5,
+    "same_formula": 3
+  },
+  "cycles": [
+    [
+      "methyl butanoate",
+      "propyl propanoate",
+      "methyl pentanoate",
+      "ethyl butanoate",
+      "pentyl propanoate",
+      "ethyl pentanoate",
+      "propyl butanoate"
+    ]
+  ]
+}
