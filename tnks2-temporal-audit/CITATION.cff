@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "Please cite this version when using the TNKS2 Temporal Audit. The README lists attribution and licences for the source data."
+title: "Prior public evidence in a time-split TNKS2 benchmark"
+authors:
+  - family-names: Wang
+    given-names: Xiaofan
+type: software
+date-released: "2026-12-07"
+commit: "6d569c010cc07ffbe43f94b5cbce05d9c569e270"
+repository-code: "https://github.com/Lindaa283/AI-Drug-Discovery"
+url: "https://github.com/Lindaa283/AI-Drug-Discovery/tree/6d569c010cc07ffbe43f94b5cbce05d9c569e270/tnks2-temporal-audit"
+identifiers:
+  - type: swh
+    value: "swh:1:dir:9bbd0ae28ddba5d1ba4ba8200476a73ebdc530cd"
+    description: "Archived study directory, including code, inputs, results and report"
+abstract: >-
+  This single-target retrospective audit traces published evidence for compounds
+  in the later group of a TNKS2 benchmark. Of 305 records, 100 matched a
+  same-target quantitative IC50 linked by ChEMBL to a publication dated 2022
+  or earlier. The audit includes the 305-row evidence table, the source inputs
+  and scripts for repeating the comparison. OpenAI Codex performed computation,
+  record matching and drafting. Human scientific review is pending.
